@@ -1,0 +1,205 @@
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 1
+Nom de l'apprenant : Awa Mbarga
+Apprenant ajouté : Awa Mbarga (TGB26-001)
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 1
+Nom de l'apprenant : Jean-Paul Essomba
+Apprenant ajouté : Jean-Paul Essomba (TGB26-002)
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 1
+Nom de l'apprenant : Mireille Ngono
+Apprenant ajouté : Mireille Ngono (TGB26-003)
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 1
+Nom de l'apprenant : Brice Tchoua
+Apprenant ajouté : Brice Tchoua (TGB26-004)
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 1
+Nom de l'apprenant : 
+Ajout annulé : Le nom ne peut pas être vide.
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 2
+Évaluations :
+  1. TP (coefficient 1)
+  2. Jalon (coefficient 2)
+  3. Projet (coefficient 3)
+Évaluation à saisir : 1
+Note de Awa Mbarga : 14
+Note de Jean-Paul Essomba : 11,5
+Note de Mireille Ngono : 17
+Note de Brice Tchoua : 8
+Notes enregistrées.
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 2
+Évaluations :
+  1. TP (coefficient 1)
+  2. Jalon (coefficient 2)
+  3. Projet (coefficient 3)
+Évaluation à saisir : 2
+Note de Awa Mbarga : 12
+Note de Jean-Paul Essomba : 9
+Note de Mireille Ngono : abc
+Note invalide : entrez un nombre entre 0 et 20.
+Note de Mireille Ngono : 15,25
+Note de Brice Tchoua : 10
+Notes enregistrées.
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 3
+Matricule  Nom                        TP    Jalon   Projet  Moyenne
+-------------------------------------------------------------------
+TGB26-001  Awa Mbarga              14,00    12,00        -    12,67
+TGB26-002  Jean-Paul Essomba       11,50     9,00        -     9,83
+TGB26-003  Mireille Ngono          17,00    15,25        -    15,83
+TGB26-004  Brice Tchoua             8,00    10,00        -     9,33
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 2
+Évaluations :
+  1. TP (coefficient 1)
+  2. Jalon (coefficient 2)
+  3. Projet (coefficient 3)
+Évaluation à saisir : 3
+Note de Awa Mbarga : 13
+Note de Jean-Paul Essomba : 10
+Note de Mireille Ngono : 16
+Note de Brice Tchoua : 7,5
+Notes enregistrées.
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 4
+Rang  Matricule  Nom                   Moyenne  Mention
+1     TGB26-003  Mireille Ngono          15,92  Bien
+2     TGB26-001  Awa Mbarga              12,83  Assez bien
+3     TGB26-002  Jean-Paul Essomba        9,92  Ajourné
+4     TGB26-004  Brice Tchoua             8,42  Ajourné
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 5
+Effectif              : 4
+Moyenne générale      : 11,77
+Meilleure moyenne     : 15,92
+Plus faible moyenne   : 8,42
+Taux de réussite      : 50,0 %
+Répartition par mention :
+  Très bien    0
+  Bien        # 1
+  Assez bien  # 1
+  Passable     0
+  Ajourné     ## 2
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 7
+Saisie invalide.
+Votre choix : x
+Saisie invalide.
+Votre choix : 6
+Matricule : TGB26-003
+Bulletin de Mireille Ngono (TGB26-003)
+  TP       (coef 1) : 17,00
+  Jalon    (coef 2) : 15,25
+  Projet   (coef 3) : 16,00
+  Moyenne pondérée : 15,92 — Bien
+
+=== Gestion des notes de la promotion ===
+1. Ajouter un apprenant
+2. Saisir les notes d'une évaluation
+3. Afficher le relevé
+4. Afficher le classement
+5. Afficher les statistiques
+6. Rechercher un apprenant (bulletin)
+0. Quitter
+Votre choix : 0
+Au revoir.

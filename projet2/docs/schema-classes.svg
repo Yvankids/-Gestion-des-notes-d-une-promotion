@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13">
+  <defs>
+    <marker id="losange" viewBox="0 0 14 14" refX="1" refY="7" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+      <path d="M1 7 L7 2 L13 7 L7 12 Z" fill="#fff" stroke="#222" stroke-width="1.5"/>
+    </marker>
+    <marker id="fleche" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M1 1 L11 6 L1 11" fill="none" stroke="#222" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="900" height="900" fill="#fff"/>
+  <text x="450" y="24" text-anchor="middle" font-size="16" font-weight="bold">Projet 2 — Gestion des notes d'une promotion : schéma des classes</text>
+
+  <!-- Evaluation -->
+  <g>
+    <rect x="40" y="50" width="330" height="140" fill="#eef4ff" stroke="#222" stroke-width="1.5"/>
+    <text x="205" y="72" text-anchor="middle" font-weight="bold">Evaluation</text>
+    <line x1="40" y1="82" x2="370" y2="82" stroke="#222"/>
+    <text x="50" y="100">- libelle : String {final}</text>
+    <text x="50" y="118">- coefficient : int {final}</text>
+    <line x1="40" y1="126" x2="370" y2="126" stroke="#222"/>
+    <text x="50" y="144">+ Evaluation(libelle, coefficient)</text>
+    <text x="50" y="162">+ getLibelle() : String</text>
+    <text x="50" y="180">+ getCoefficient() : int</text>
+  </g>
+
+  <!-- Apprenant -->
+  <g>
+    <rect x="450" y="50" width="420" height="260" fill="#eefaf0" stroke="#222" stroke-width="1.5"/>
+    <text x="660" y="72" text-anchor="middle" font-weight="bold">Apprenant</text>
+    <line x1="450" y1="82" x2="870" y2="82" stroke="#222"/>
+    <text x="460" y="100">- compteur : int {static}</text>
+    <text x="460" y="118">- matricule : String {final}</text>
+    <text x="460" y="136">- nom : String {final}</text>
+    <text x="460" y="154">- notes : double[]  (parallèle aux évaluations, -1 = non saisie)</text>
+    <line x1="450" y1="162" x2="870" y2="162" stroke="#222"/>
+    <text x="460" y="180">+ Apprenant(nom, nbEvaluations)</text>
+    <text x="460" y="198">+ setNote(indice, note)  (validée 0..20)</text>
+    <text x="460" y="216">+ getNote(indice) : double</text>
+    <text x="460" y="234">+ noteSaisie(indice) : boolean</text>
+    <text x="460" y="252">+ moyenne(Evaluation[]) : double</text>
+    <text x="460" y="270">+ mention(double) : String {static}</text>
+    <text x="460" y="288">+ noteValide(double) : boolean {static}</text>
+  </g>
+
+  <!-- Promotion -->
+  <g>
+    <rect x="250" y="370" width="400" height="270" fill="#fff8e8" stroke="#222" stroke-width="1.5"/>
+    <text x="450" y="392" text-anchor="middle" font-weight="bold">Promotion</text>
+    <line x1="250" y1="402" x2="650" y2="402" stroke="#222"/>
+    <text x="260" y="420">- evaluations : Evaluation[]</text>
+    <text x="260" y="438">- apprenants : Apprenant[30]</text>
+    <text x="260" y="456">- effectif : int</text>
+    <line x1="250" y1="464" x2="650" y2="464" stroke="#222"/>
+    <text x="260" y="482">+ ajouter(nom) : String</text>
+    <text x="260" y="500">+ chercher(matricule) : int</text>
+    <text x="260" y="518">+ saisirNote(iApprenant, iEval, note)</text>
+    <text x="260" y="536">+ afficherReleve()</text>
+    <text x="260" y="554">+ afficherBulletin(indice)</text>
+    <text x="260" y="572">+ classement()</text>
+    <text x="260" y="590">+ afficherStatistiques()</text>
+    <text x="260" y="608">- ordreDecroissant(moyennes) : int[]  (tri par sélection)</text>
+    <text x="260" y="626">- calculerMoyennes() : double[]</text>
+  </g>
+
+  <!-- GestionNotes -->
+  <g>
+    <rect x="250" y="700" width="400" height="170" fill="#fdeeee" stroke="#222" stroke-width="1.5"/>
+    <text x="450" y="722" text-anchor="middle" font-weight="bold">GestionNotes</text>
+    <line x1="250" y1="732" x2="650" y2="732" stroke="#222"/>
+    <text x="260" y="750">- SCANNER : Scanner {static, final}</text>
+    <text x="260" y="768">- promotion : Promotion {static}</text>
+    <line x1="250" y1="776" x2="650" y2="776" stroke="#222"/>
+    <text x="260" y="794">+ main(String[])  (menu)</text>
+    <text x="260" y="812">- ajouter() / saisir() / releve()</text>
+    <text x="260" y="830">- classement() / statistiques() / rechercher()</text>
+    <text x="260" y="848">- lireLigne() / lireEntier() / lireNote()</text>
+  </g>
+
+  <!-- Relations -->
+  <line x1="450" y1="700" x2="450" y2="640" stroke="#222" stroke-width="1.5" marker-end="url(#fleche)"/>
+  <text x="460" y="672">utilise</text>
+
+  <line x1="310" y1="370" x2="205" y2="190" stroke="#222" stroke-width="1.5" marker-start="url(#losange)"/>
+  <text x="195" y="300" text-anchor="end">1..*  evaluations</text>
+
+  <line x1="590" y1="370" x2="660" y2="310" stroke="#222" stroke-width="1.5" marker-start="url(#losange)"/>
+  <text x="640" y="350">0..30  apprenants</text>
+
+  <line x1="450" y1="130" x2="372" y2="130" stroke="#222" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#fleche)"/>
+  <text x="411" y="118" text-anchor="middle" font-size="11">utilise</text>
+</svg>
